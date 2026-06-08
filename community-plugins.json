@@ -31876,5 +31876,12 @@
     "author": "willwang",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Display heading level markers before headings in Live Preview and Reading view.",
     "repo": "willsho/obsidian-headings-indicator"
-  }
+  },
+	{
+		"id": "markcalc",
+		"name": "MarkCalc",
+		"author": "Levis-Code",
+		"description": "Spreadsheet-style formulas in Markdown tables. Results live as plain, portable text, not a rendered view. Aggregates, lookups, dates, custom functions, and cross-note references with automatic recalculation.",
+		"repo": "Levis-Code/markcalc"
+	}
 ]
